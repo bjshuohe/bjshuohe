@@ -1,0 +1,10 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#000000" />
+  <g opacity="0.2">
+    <path d="M0 200 L1920 800" stroke="#76b900" stroke-width="1" />
+    <path d="M0 400 L1920 1000" stroke="#76b900" stroke-width="1" />
+    <path d="M0 600 L1920 1200" stroke="#76b900" stroke-width="1" />
+    <path d="M200 0 L1000 1080" stroke="#76b900" stroke-width="1" />
+    <path d="M400 0 L1200 1080" stroke="#76b900" stroke-width="1" />
+  </g>
+</svg>

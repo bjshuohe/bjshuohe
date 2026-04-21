@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHUOHE | Global Mobile Visionary</title>
+    <meta name="description" content="Redefining global mobile services through innovation and expertise.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Background Layer -->
+    <canvas id="bg-canvas"></canvas>
+
+    <header id="header">
+        <nav>
+            <div class="logo">
+                <a href="#home">
+                    <img src="svg/logo.svg" alt="SHUOHE" style="height: 35px; filter: drop-shadow(0 0 5px var(--primary-neon));">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#business">Solutions</a></li>
+                <li><a href="#team">Experts</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title" id="main-title">SHUOHE</h1>
+                <p class="hero-subtitle" id="typewriter"></p>
+                <button class="btn-magnetic" onclick="document.getElementById('business').scrollIntoView({behavior:'smooth'})">
+                    Discover Innovation
+                </button>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <!-- Business Section -->
+        <section id="business" class="section">
+            <h2 class="section-title" data-reveal style="margin-bottom: 80px; font-family: var(--font-heading); font-size: 3rem;">CORE SOLUTIONS</h2>
+            <div class="grid-asymmetric">
+                <div class="glass-card card-1" data-reveal>
+                    <div class="card-icon"><svg width="40" height="40" fill="url(#grad1)"><use href="svg/icons.svg#icon-ops"/></svg></div>
+                    <h3>Global Operations</h3>
+                    <p>Strategic growth hacking and localized operation management for worldwide markets.</p>
+                </div>
+                <div class="glass-card card-2" data-reveal>
+                    <div class="card-icon"><svg width="40" height="40" fill="url(#grad1)"><use href="svg/icons.svg#icon-dev"/></svg></div>
+                    <h3>Intelligent R&D</h3>
+                    <p>Pushing the boundaries of mobile technology with high-performance architectures.</p>
+                </div>
+                <div class="glass-card card-3" data-reveal>
+                    <div class="card-icon"><svg width="40" height="40" fill="url(#grad1)"><use href="svg/icons.svg#icon-global"/></svg></div>
+                    <h3>Self-Pub Power</h3>
+                    <p>Internal ecosystem focused on user-centric gaming and utility applications.</p>
+                </div>
+                <div class="glass-card card-4" data-reveal>
+                    <div class="card-icon"><svg width="40" height="40" fill="url(#grad1)"><use href="svg/icons.svg#icon-team"/></svg></div>
+                    <h3>Monetization Lab</h3>
+                    <p>Advanced AdTech and IAP optimization strategies for sustainable revenue.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diagonal Branding Section -->
+        <div class="diagonal-box">
+            <div style="max-width: 1400px; margin: 0 auto; padding: 0 10%;">
+                <h2 style="font-family: var(--font-heading); font-size: clamp(2rem, 5vw, 4rem); line-height: 1.2;">
+                    WHERE <span style="color: var(--primary-neon)">CODE</span> MEETS <br>
+                    <span style="color: var(--secondary-neon)">CREATIVITY</span>.
+                </h2>
+            </div>
+        </div>
+
+        <!-- Team Section -->
+        <section id="team" class="section">
+            <h2 class="section-title" data-reveal style="font-family: var(--font-heading); margin-bottom: 60px;">THE ELITE</h2>
+            <div class="grid-asymmetric">
+                <div class="glass-card" style="grid-column: 1 / 7;" data-reveal>
+                    <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
+                        <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--gradient-main); padding: 2px;">
+                            <div style="width: 100%; height: 100%; border-radius: 50%; background: #222;"></div>
+                        </div>
+                        <div>
+                            <h4>Visionary Leaders</h4>
+                            <p style="color: var(--primary-neon)">Ex-Microsoft & Broadcom</p>
+                        </div>
+                    </div>
+                    <p>Our DNA is built by veterans who shaped the industry. We bring the discipline of big-tech to the agility of mobile.</p>
+                </div>
+                <div class="glass-card" style="grid-column: 7 / 13;" data-reveal>
+                    <div class="radar-container">
+                        <svg viewBox="0 0 100 100" style="width: 100%; height: 100%;">
+                            <polygon points="50,10 90,40 75,90 25,90 10,40" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                            <polygon points="50,20 80,45 70,80 30,80 20,45" fill="var(--primary-neon)" fill-opacity="0.4" stroke="var(--primary-neon)" stroke-width="2"/>
+                            <text x="50" y="8" text-anchor="middle" font-size="5" fill="white">R&D</text>
+                            <text x="95" y="40" text-anchor="start" font-size="5" fill="white">OPS</text>
+                            <text x="75" y="98" text-anchor="middle" font-size="5" fill="white">BI</text>
+                        </svg>
+                    </div>
+                    <h4 style="text-align: center">Expertise Matrix</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="glass-card" style="max-width: 800px; margin: 0 auto;" data-reveal>
+                <h2 style="font-family: var(--font-heading); margin-bottom: 30px;">GET IN TOUCH</h2>
+                <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                    <div>
+                        <p style="margin-bottom: 20px">Let's build something extraordinary together.</p>
+                        <p><strong style="color: var(--primary-neon)">Address:</strong> Room 309, 3rd Floor, Building 6, No. 2 Courtyard, Jinsui Road, Shunyi District, Beijing</p>
+                        <p><strong style="color: var(--primary-neon)">Tech:</strong> support@bjshuohe.com</p>
+                        <p><strong style="color: var(--secondary-neon)">Biz:</strong> shenyudong@bjshuohe.com</p>
+                    </div>
+                    <div class="contact-form">
+                        <input type="text" placeholder="Your Project" style="width:100%; padding:15px; background:rgba(255,255,255,0.05); border:1px solid #333; border-radius:10px; color:white; margin-bottom:15px;">
+                        <button class="btn-magnetic" style="margin-top:0; width:100%">Connect</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+            <p>&copy; 2024 SHUOHE GLOBAL. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="privacy.html" style="margin-right: 20px">Privacy</a>
+                <a href="terms.html">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SVG Gradients -->
+    <svg width="0" height="0" style="position: absolute;">
+        <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:var(--primary-neon);stop-opacity:1" />
+                <stop offset="100%" style="stop-color:var(--secondary-neon);stop-opacity:1" />
+            </linearGradient>
+        </defs>
+    </svg>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
